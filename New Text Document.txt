@@ -1,0 +1,68 @@
+<html>
+<hello Vaibhav 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+        }
+        footer {
+            background-color: #03045e;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to AV Website</h1>
+        <p>kirni</p>
+    </header>
+<img src="https://www.pngkit.com/png/detail/854-8544538_emblem-of-india-ashok-stambh-logo-hd.png">
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <h2>About This Site</h2>
+        <p>This is a simple website created using HTML and CSS. You can customize it to add more features like images, forms, and interactive elements. purchase and selling wi=ebsite</p>
+    </main>
+
+    <footer>
+        &copy; 2025 MyWebsite. All rights reserved.
+    </footer>
+
+</body>
+</html>
